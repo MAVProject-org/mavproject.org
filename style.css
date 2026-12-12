@@ -14,7 +14,7 @@ nav a,.btn,.brand{text-decoration:none}
 .btn{display:inline-flex;justify-content:center;gap:18px;background:var(--rust);color:var(--paper);padding:14px 25px;border-radius:9px;font-size:16px;font-weight:600}
 .btn:hover{background:var(--mint);color:var(--paper)}
 .btn span{font-size:21px;line-height:1}
-nav .btn{padding:10px 22px}
+
 .row{gap:26px;flex-wrap:wrap;margin-top:34px}
 .text,.studies a,details a{font-weight:600;font-size:16px}
 .hero,.split,.steps{display:grid;align-items:center;grid-template-columns:1.05fr 1fr;gap:4%}
@@ -55,9 +55,9 @@ summary{cursor:pointer;font-weight:600}
 .steps b{display:block;color:var(--rust);font:italic 26px Georgia;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:24px}
 .demo{border-top:1px solid var(--line);padding-top:44px}
 .demo details:first-child{border:0;padding-top:0}
-.budget div{display:flex;justify-content:space-between;gap:1em;border-bottom:1px solid var(--line);padding:16px 0}
-.budget div:last-of-type{font-size:24px;border:0}
-.budget p{background:var(--soft);text-align:center;border-radius:32px;padding:12px;font-weight:600}
+
+
+
 footer{padding:40px 0;font-size:15px}
 footer a:hover{color:var(--mint)}
 @media(max-width:950px){
@@ -71,7 +71,7 @@ nav,.btn,.text{font-size:14px}
 @media(max-width:780px){
 nav{flex-wrap:wrap;padding:18px 0;gap:20px}
 .links{order:3;width:100%;justify-content:space-between;gap:6px;font-size:clamp(12px,3.35vw,15px)}
-nav .btn{padding:8px 18px}
+
 .brand{font-size:27px}
 .brand svg{width:30px}
 .hero,.split,.steps{grid-template-columns:1fr;gap:32px}
@@ -88,11 +88,11 @@ body{font-size:17px}
 button{padding:12px 13px;font-size:14px}
 ol{margin-left:6px}
 footer .wrap{flex-direction:column;gap:18px;text-align:center}
-.budget div:last-of-type{font-size:21px}
+
 }
 
 .brand{font: bold 28px Georgia;letter-spacing:-1.4px;white-space:nowrap}.brand img{width:35px;height:35px}
-.art{aspect-ratio:1;max-width:535px}.hero{gap:5%}.dark,footer{background:#100e17;color:var(--ink)}#story,#how{background:var(--soft)}.budget p{background:var(--soft)}
+.art{aspect-ratio:1;max-width:535px}.hero{gap:5%}.dark,footer{background:#100e17;color:var(--ink)}#story,#how{background:var(--soft)}
 @media(max-width:970px){.brand{font-size:23px}.brand img{width:27px;height:27px}}
 @media(max-width:780px){.brand{font-size:24px}.art{max-width:365px}}
 
