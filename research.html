@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg">
+<title>Research · MAV Project</title>
+<link rel="canonical" href="https://mavproject.org/research.html">
+<meta name="description" content="Explore what earlier posts revealed in one public timeline and what MAV still needs to test.">
+</head><body id="top">
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="index.html#top"><img src="mark.svg" alt="" width="38" height="38">MAV Project</a>
+<div class="links"><a href="index.html#story">Her story</a><a href="demo.html">The first minute</a><a href="research.html">Research</a></div>
+</nav></header>
+<main>
+<article class="reading"><div class="eyebrow">Our research</div><h1>What gets <em>missed?</em></h1>
+<p class="lead">If you only saw the last five minutes of her posts, you’d miss the message where she asked for help.</p>
+<p>We looked back from the start of her goodbye. Choose a stretch of time to see which earlier messages were still in view.</p>
+<div class="tabs" role="group" aria-label="Earlier posts to include">
+<button data-time="5">5 minutes</button><button data-time="60">1 hour</button><button data-time="120">2 hours</button><button data-time="180" aria-pressed="true">3 hours</button></div>
+<div class="split explorer">
+<div aria-live="polite"><strong id="count">7 earlier posts</strong><p id="finding">The longer view also includes her thoughts about how others might react to her death.</p><small>Selected moments are shown. The count includes everyday posts.</small></div>
+<ol id="timeline">
+<li data-age="9409"><time>2h 36m earlier</time>She wondered how others would react.</li>
+<li data-age="6028"><time>1h 40m earlier</time>She suggested she might act soon.</li>
+<li data-age="2899"><time>48m earlier</time>She asked for help.</li>
+<li><time>Reference point</time>The farewell began.</li>
+</ol></div>
+
+<p class="note">The archive is incomplete. The times show the gaps between posts. We can’t tell from those gaps how much time anyone had to help.</p>
+<h2>Why look back at all?</h2>
+<p>A message can read differently once you know what came before it. We want to find out how much context helps a trained reader notice danger without bringing in more of someone’s personal life than necessary. A clear call for help should go straight to review.</p>
+<div class="studies">
+<h3>How quickly can thoughts change?</h3>
+<p>In a 42-day study of 105 adults, periods of elevated suicidal thinking lasted one to three hours on average. The study measured participants’ experiences. It did not establish a deadline for responding to a post.</p>
+<a href="https://pubmed.ncbi.nlm.nih.gov/37071683/">Coppersmith et al. · PNAS, 2023 ↗</a>
+<h3>What can earlier messages add?</h3>
+<p>Researchers interviewed 349 hospitalized adults. They compared the six hours before an attempt with the same hours a day earlier. Suicide-related communication was among the signs associated with the period before an attempt.</p>
+<a href="https://pubmed.ncbi.nlm.nih.gov/35074021/">Bagge et al. · Psychological Medicine, 2023 ↗</a>
+</div>
+<h2>How would we know it helped?</h2>
+<p>We’d give equally staffed teams the same fictional cases. We’d count the urgent messages each team missed and time how long it took someone to start a response. We’d also check how often false alarms kept them from another person who needed help.</p>
+<p>For a future pilot, we’d also ask how often a person in danger and a trained responder exchanged messages within ten minutes. We’d keep people who never replied in the results. Otherwise we could miss the very people we built this for.</p>
+<a class="ink" href="demo.html">Read about the first minute →</a></article><script>
+const tabs=document.querySelectorAll('.tabs button');
+const views={5:[0,'Only the farewell is visible. The earlier plea falls outside this view.'],60:[5,'The request for help is visible, along with a discussion of death.'],120:[6,'The reviewer can also see that she had suggested she might act soon.'],180:[7,'The longer view also includes her thoughts about how others might react to her death.']};
+tabs.forEach(tab=>tab.onclick=()=>{
+ const mins=Number(tab.dataset.time);
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)));
+ document.querySelectorAll('[data-age]').forEach(item=>item.hidden=item.dataset.age>mins*60);
+ document.querySelector('#count').textContent=views[mins][0]+' earlier posts';
+ document.querySelector('#finding').textContent=views[mins][1];
+});
+</script></main>
+<footer><div class="wrap"><a class="brand" href="index.html#top"><img src="mark.svg" alt="" width="32" height="32">MAV Project</a><p>Independent nonprofit suicide prevention project</p><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
