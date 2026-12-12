@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One private request · MAV Project</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
+<body><header><nav class="wrap"><a class="brand" href="index.html"><img src="mark.svg" alt="">MAV Project</a><a href="index.html#how">← How it works</a></nav></header>
+<main class="guide wrap">
+<div class="label">A fictional example</div>
+<h1>When the first service <em>doesn’t answer</em></h1>
+<p class="big">Imagine someone on X who wants to talk to a person privately. They agree to a connection with either of two approved services.</p>
+<p>This is a walkthrough of a proposed feature. The times below are examples. No messages are sent and no one is waiting for you to act.</p>
+<ol>
+<li><time>0 seconds</time><h3>The person asks for a conversation</h3><p>X keeps its usual safety response active. It gives MAV permission to invite one staffed service. The invitation carries no post, name or account history.</p></li>
+<li><time>2 seconds</time><h3>The invitation arrives</h3><p>The first service confirms delivery. Nobody has accepted the conversation yet.</p></li>
+<li><time>30 seconds</time><h3>X closes the first invitation</h3><p>Once X knows the first service can no longer claim it, MAV can try the backup the person approved. If X cannot confirm cancellation, it keeps responsibility and blocks a second invitation.</p></li>
+<li><time>38 seconds</time><h3>A responder accepts</h3><p>X confirms the second service as the only recipient. A late response from the first service cannot reopen the invitation. We still don’t know whether the person and the responder have spoken.</p></li>
+<li><time>51 seconds</time><h3>They exchange messages</h3><p>Both people have now replied. This is the first point at which the system could count a two-way connection. MAV would never see what they said.</p></li>
+</ol>
+<h2>If things go differently</h2>
+<details open><summary>Neither service accepts</summary><p>A refusal ends an invitation immediately. Each service has up to 30 seconds in the proposed test. If both attempts fail, the transfer stays unconfirmed. X’s normal safety response continues and the person keeps direct access to support options.</p></details>
+<details open><summary>The person never responds to an offer</summary><p>No private invitation is sent without permission. If a witness reports urgent danger, the platform’s safety team handles it independently, without waiting for a reply.</p></details>
+<details><summary>What happens after five minutes?</summary><p>The original routing permission expires at the latest after five minutes, even if there was a retry. A conversation that has already started can continue independently.</p></details>
+<p><a href="index.html#research">Read the research →</a></p>
+</main></body></html>

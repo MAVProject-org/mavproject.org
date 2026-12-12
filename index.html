@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>MAV Project — A private way to reach a person</title>
+<meta name="description" content="A proposed way to connect people on X privately with trained responders. Read the story, research and a worked example.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg"><link rel="canonical" href="https://mavproject.org/"></head>
+<body id="top">
+<header><nav class="wrap" aria-label="Main"><a class="brand" href="#top"><img src="mark.svg" width="37" height="37" alt="">MAV Project</a>
+<div class="links"><a href="#story">The story</a><a href="#research">Research</a><a href="#how">How it works</a><a href="demo.html">Example</a></div>
+<a class="btn" href="#donate">Donate <span>↗</span></a></nav></header>
+<main>
+<div class="wrap hero"><div>
+<div class="label">An independent suicide prevention project</div>
+<h1>A private way<br>to ask for<br><em>help.</em></h1>
+<p>MAV Project proposes a way for someone on X to talk privately with a trained responder without posting their name, sharing a location or opening their DMs.</p>
+<div class="row"><a class="btn" href="#story">Read the story <span>↓</span></a><a class="text" href="demo.html">Follow an example →</a></div>
+</div>
+<img class="art" src="scene.svg" alt="">
+</div>
+<section id="story"><div class="wrap split"><div><div class="label">The story behind MAV Project</div><h2>She called it<br><em>her diary.</em></h2></div>
+<div><p class="big">She had started the account to write down how she felt. She was surprised by how many people ended up reading it.</p>
+<p>Months later, when someone mentioned a friend asking for their account name, she described keeping hers to herself.</p>
+<p>In a later sequence of posts, she asked for help. About 48 minutes passed before she shared her name in a farewell. Reading those posts in order raised a question for me. Could she have asked a trained person for help privately, right when she wanted it?</p>
+<p>That’s why I’m building MAV Project. I want people to have a way to reach someone and still decide what they share.</p>
+<p class="signature">Casey Potenzone <small>Founder, MAV Project</small></p></div></div></section>
+<section class="dark" id="research"><div class="wrap">
+<div class="label">The research</div><h2>What did the earlier posts add?</h2>
+<p class="intro">Imagine reading the opening of her farewell. Change how far back you can look in the available posts. Each view ends at the same moment.</p>
+<div class="tabs" role="group" aria-label="Earlier posts to include">
+<button data-time="5">5 minutes</button><button data-time="60">1 hour</button><button data-time="120">2 hours</button><button data-time="180" aria-pressed="true">3 hours</button></div>
+<div class="split explorer">
+<div aria-live="polite"><strong id="count">7 earlier posts</strong><p id="finding">The longer view also includes her thoughts about how others might react to her death.</p><small>Selected moments are shown. The count includes everyday posts.</small></div>
+<ol id="timeline">
+<li data-age="9409"><time>2h 36m earlier</time>She wondered how others would react.</li>
+<li data-age="6028"><time>1h 40m earlier</time>She suggested she might act soon.</li>
+<li data-age="2899"><time>48m earlier</time>She asked for help.</li>
+<li><time>Reference point</time>The farewell began.</li>
+</ol></div>
+<p class="note">These intervals come from one incomplete public record. They tell us when messages appeared. They cannot establish when harm occurred or whether a different response would have changed the outcome.</p>
+</div></section>
+<section><div class="wrap split"><div><div class="label">Published evidence</div><h2>Why test<br><em>three hours?</em></h2><p>We want to find the shortest span of context that helps a reviewer make a better decision. Three hours is one possibility. Someone asking directly for support could skip this step entirely.</p></div>
+<div class="studies">
+<h3>How quickly can thoughts change?</h3>
+<p>In a 42-day study of 105 adults, periods of elevated suicidal thinking lasted one to three hours on average. The study measured participants’ experiences. It did not establish a deadline for responding to a post.</p>
+<a href="https://pubmed.ncbi.nlm.nih.gov/37071683/">Coppersmith et al. · PNAS, 2023 ↗</a>
+<h3>What can earlier messages add?</h3>
+<p>Researchers interviewed 349 hospitalized adults. They compared the six hours before an attempt with the same hours a day earlier. Suicide-related communication was among the signs associated with the period before an attempt.</p>
+<a href="https://pubmed.ncbi.nlm.nih.gov/35074021/">Bagge et al. · Psychological Medicine, 2023 ↗</a>
+<details><summary>What would count as success?</summary><p>With equal staffing, would more people in urgent situations exchange messages with a trained responder within ten minutes of the first actionable post? That’s a research question. Ten minutes is a measurement interval, never a reason to wait.</p><p>We would track missed cases, false alerts, failed connections and elapsed time separately. The timeline above shows what context was available in one record. It cannot test whether the service works.</p></details></div></div></section>
+<section id="how"><div class="wrap"><div class="label">The proposal for X</div><h2>How a private connection would work</h2>
+<p class="intro">This site explains a design. It has no live connection to X or a crisis service. It cannot receive reports or requests for help.</p>
+<div class="steps"><div><b>01</b><h3>The person chooses</h3><p>Someone could ask for help directly or accept an offer visible only to them. They would choose whether to connect and which services may receive the request. Nothing would appear on their profile.</p></div>
+<div><b>02</b><h3>A service accepts</h3><p>MAV would check which approved services have staff available and send one private invitation at a time. X would confirm a single recipient. A delivery receipt alone would leave the request open.</p></div>
+<div><b>03</b><h3>Two people talk</h3><p>The person and a trained responder would speak directly through a private session. Only an exchange in both directions would count as contact. It would tell us that they spoke, without assuming the problem was resolved.</p></div></div>
+<div class="split demo"><div><h3>What if nobody answers?</h3><p>Follow one fictional request through a missed invitation, a backup service and a conversation. See what changes if the person can’t respond.</p><a class="btn" href="demo.html">Follow the example <span>→</span></a></div>
+<div><details open><summary>What if the person can’t reply?</summary><p>X’s safety team would keep responsibility for the original report and act under its existing procedures immediately. Silence would never count as consent. MAV wouldn’t contact family, post a reply or dispatch emergency services.</p></details>
+<details><summary>What information would leave X?</summary><p>The router would receive a short-lived reference, eligibility details such as language and broad service region, permission scope and a deadline. No name, handle, post, precise location or conversation would go through it. Only X could check earlier posts.</p><p>The invitation would expire no later than five minutes after the original request. That limit applies to routing. An accepted conversation and the platform’s own records have separate rules.</p></details>
+<details><summary>Who would run it?</summary><p>Under the technical proposal, X would own safety decisions and a qualified service would staff private conversations. MAV would maintain routing software on Azure. No cases would go to the founder. Live use requires written agreements, privacy review, trained coverage and successful failure tests.</p><a href="https://docs.x.com/developer-terms/restricted-use-cases">X developer restrictions ↗</a></details></div></div>
+</div></section>
+<section id="donate"><div class="wrap split"><div><div class="label">Support MAV Project</div><h2>Help fund<br><em>the first year.</em></h2><p>Our goal is $3,000. We’re starting with free hosting. Up to $600 is reserved for domain renewal, monitoring, email and future hosting needs. I’m contributing the development work and plan to give MAV Project to a nonprofit that can maintain it.</p>
+<a class="text" href="appeal.pdf">Read the donation appeal (PDF) ↗</a></div>
+<div class="budget"><div><span>Annual operating reserve</span><b>$600</b></div><div><span>Privacy and legal review</span><b>$1,200</b></div><div><span>Legal transfer to a nonprofit</span><b>$1,200</b></div><div><span>First-year goal</span><b>$3,000</b></div><p>Donation link coming soon</p></div></div></section>
+</main><footer><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="37" height="37" alt="">MAV Project</a><span>mavproject.org · Casey Potenzone</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const tabs=document.querySelectorAll('.tabs button');
+const views={5:[0,'Only the farewell is visible. The earlier plea falls outside this view.'],60:[5,'The request for help is visible, along with a discussion of death.'],120:[6,'The reviewer can also see that she had suggested she might act soon.'],180:[7,'The longer view also includes her thoughts about how others might react to her death.']};
+tabs.forEach(tab=>tab.onclick=()=>{
+ const mins=Number(tab.dataset.time);
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)));
+ document.querySelectorAll('[data-age]').forEach(item=>item.hidden=item.dataset.age>mins*60);
+ document.querySelector('#count').textContent=views[mins][0]+' earlier posts';
+ document.querySelector('#finding').textContent=views[mins][1];
+});
+</script></body></html>
