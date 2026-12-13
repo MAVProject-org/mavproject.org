@@ -28,7 +28,9 @@
 
 <p class="note">The archive is incomplete. The times show the gaps between posts. We can’t tell from those gaps how much time anyone had to help.</p>
 <h2>Why look back at all?</h2>
-<p>A message can read differently once you know what came before it. We want to find out how much context helps a trained reader notice danger without bringing in more of someone’s personal life than necessary. A clear call for help should go straight to review.</p>
+<p>We ran the same five fictional posts through MAV twice. In the first run, the software could look back five minutes. In the second, it could look back three hours.</p>
+<p>In both runs, MAV flagged a direct request for help immediately. With three hours of context, it also flagged an earlier message for a closer look. The person had described feeling trapped, then said 54 minutes later that they might act on those thoughts.</p>
+<p>That result comes from a scripted test. The prototype checks for specific phrases. It can miss what someone means, especially when they’re joking, quoting a friend or using words we didn’t anticipate.</p>
 <div class="studies">
 <h3>How quickly can thoughts change?</h3>
 <p>In a 42-day study of 105 adults, periods of elevated suicidal thinking lasted one to three hours on average. The study measured participants’ experiences. It did not establish a deadline for responding to a post.</p>
@@ -37,9 +39,9 @@
 <p>Researchers interviewed 349 hospitalized adults. They compared the six hours before an attempt with the same hours a day earlier. Suicide-related communication was among the signs associated with the period before an attempt.</p>
 <a href="https://pubmed.ncbi.nlm.nih.gov/35074021/">Bagge et al. · Psychological Medicine, 2023 ↗</a>
 </div>
-<h2>How would we know it helped?</h2>
-<p>We’d give equally staffed teams the same fictional cases. We’d count the urgent messages each team missed and time how long it took someone to start a response. We’d also check how often false alarms kept them from another person who needed help.</p>
-<p>For a future pilot, we’d also ask how often a person in danger and a trained responder exchanged messages within ten minutes. We’d keep people who never replied in the results. Otherwise we could miss the very people we built this for.</p>
+<h2>How will we know it helps?</h2>
+<p>Our next test is to give two equally staffed teams the same fictional cases, one team using MAV and one working without it. We’ll count the urgent messages each team misses, time how long it takes someone to act and check whether false alarms delay help for someone else.</p>
+<p>We also want to know how often the person asking for help and a trained responder exchange messages within ten minutes. People who never reply have to stay in the count. Otherwise we could miss the very people we built this for.</p>
 <a class="ink" href="demo.html">Read about the first minute →</a></article><script>
 const tabs=document.querySelectorAll('.tabs button');
 const views={5:[0,'Only the farewell is visible. The earlier plea falls outside this view.'],60:[5,'The request for help is visible, along with a discussion of death.'],120:[6,'The reviewer can also see that she had suggested she might act soon.'],180:[7,'The longer view also includes her thoughts about how others might react to her death.']};
